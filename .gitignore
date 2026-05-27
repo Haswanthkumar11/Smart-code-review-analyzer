@@ -1,0 +1,29 @@
+# Java / Maven
+backend/target/
+backend/*.jar
+*.class
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+
+# Environment
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+mysql_data/
+sonarqube_data/
